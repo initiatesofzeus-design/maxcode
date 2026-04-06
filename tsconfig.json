@@ -1,0 +1,27 @@
+{
+  "compilerOptions": {
+    "target": "ES2022",
+    "module": "NodeNext",
+    "moduleResolution": "NodeNext",
+    "lib": ["ES2022", "DOM"],
+    "outDir": "./dist",
+    "rootDir": ".",
+    "strict": true,
+    "esModuleInterop": true,
+    "skipLibCheck": true,
+    "forceConsistentCasingInFileNames": true,
+    "resolveJsonModule": true,
+    "declaration": true,
+    "declarationMap": true,
+    "sourceMap": true,
+    "paths": {
+      "@core/*": ["./core/*"],
+      "@memory/*": ["./memory/*"],
+      "@brains/*": ["./brains/*"],
+      "@embeddings/*": ["./embeddings/*"],
+      "@evolution/*": ["./evolution/*"]
+    }
+  },
+  "include": ["core/**/*", "memory/**/*", "brains/**/*", "embeddings/**/*", "evolution/**/*", "context/**/*", "anti-slop/**/*", "scripts/**/*", "tests/**/*"],
+  "exclude": ["node_modules", "dist", "src"]
+}

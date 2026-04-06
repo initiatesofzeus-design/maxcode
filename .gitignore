@@ -1,0 +1,16 @@
+node_modules/
+dist/
+.env
+results/
+memory-store/
+*.log
+build-result.txt
+
+# Claude Code decompiled source — reference only, NOT redistributable
+src/
+
+# Runtime state
+.ant-colony/
+.maxcode-memory/
+lance-db/
+learned-skills/

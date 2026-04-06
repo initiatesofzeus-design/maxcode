@@ -1,0 +1,27 @@
+{
+  "name": "maxcode",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Self-evolving coding agent built on the pi.dev harness",
+  "scripts": {
+    "build": "tsc",
+    "evolve": "tsx evolution/evolution.ts",
+    "benchmark": "tsx scripts/benchmark.ts",
+    "test": "tsx --test tests/**/*.test.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "@lancedb/lancedb": "^0.27.2",
+    "apache-arrow": "^18.1.0",
+    "dotenv": "^17.4.0",
+    "tiktoken": "^1.0.22",
+    "tsx": "^4.21.0",
+    "zod": "^4.3.6"
+  },
+  "devDependencies": {
+    "@types/node": "^25.5.2"
+  }
+}
